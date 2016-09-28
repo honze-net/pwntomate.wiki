@@ -1,12 +1,12 @@
-Usage: pwntomate [options]
+Usage: pwntomate.py [options]  
 
 Options:  
-`   -h, --help`  
-`   --scan TARGETS`  
-`   --scanxml NMAPXMLOUTPUTFILE`  
-`   --output LOCATION`  
-`   --tools LISTOFTOOLS`  
+` -h, --help`  
+ `--scan TARGETS (not implemented)`  
+ `--scanxml PATH (nmap xml file)`  
+ `--output PATH (path prefix for all outputs. scheme: output/ip/port/tool)`  
+ `--tools LISTOFTOOLS (not implemented)`  
+
 
 Examples:  
-`pwntomate --scan targets.txt --output ./results/ --tools ssh-audit,sslyze,dirb,nikto`
-`pwntomate --scanxml nmap.xml --output ./results/ --tools ALL`
+`pwntomate.py --scanxml nmap.xml --output results`
