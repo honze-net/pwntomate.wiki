@@ -12,5 +12,5 @@ Examples:
 `pwntomate.py --scanxml nmap.xml --output results`
 
 
-You can do nasty things, but be careful:
+You can do nasty things, but be careful:  
 `pwntomate.py -i nmap.xml | sed '/#!\/bin\/bash/,$!d' | bash`
