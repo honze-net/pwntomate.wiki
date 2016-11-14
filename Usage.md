@@ -6,7 +6,7 @@ Options:
 ` -b, --baseoutputdir PATH (path prefix for all outputs. scheme: baseoutputdir/ip/port/toolname)`  
 
 Examples:  
-`./pwntomate.py --scanxml nmap.xml --output results`
+`./pwntomate.py -i nmap.xml` outputs some information and a shell script to stdio
 
 You can do nasty things, but be careful:  
-`./pwntomate.py -i nmap.xml | sed '/#!\/bin\/bash/,$!d' | bash`
+`./pwntomate.py -i nmap.xml | sed '/#!\/bin\/bash/,$!d' | bash` pipes the shell directly to bash
