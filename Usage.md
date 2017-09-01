@@ -1,12 +1,10 @@
-Usage: ./pwntomate.py [options]  
+    usage: pwntomate.py [-h] [-b BASEDIR] [-t TOOLDIR] [-x] xml
 
-Options:  
-` -h, --help`  
-` -i, --inputxml PATH (nmap xml file)`  
-` -b, --baseoutputdir PATH (path prefix for all outputs. scheme: baseoutputdir/ip/port/toolname)`  
+    positional arguments:
+      xml         path to Nmap XML file
 
-Examples:  
-`./pwntomate.py -i nmap.xml` outputs some information and a shell script to stdio.
-
-You can do nasty things, but be careful:  
-`./pwntomate.py -i nmap.xml | sed '/#!\/bin\/bash/,$!d' | bash` pipes the shell script directly to bash.
+    optional arguments:
+      -h, --help  show this help message and exit
+      -b BASEDIR  path to base directory for tool output (default: ~/.pwntomate)
+      -t TOOLDIR  path to custom tool directory (default: ./tools)
+      -x          Executes the generated script automatically. (Be careful!)
